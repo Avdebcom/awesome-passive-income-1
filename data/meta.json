@@ -1,0 +1,66 @@
+{
+ "categories": [
+  {
+   "id": "digital-products",
+   "title": "Digital products and downloads",
+   "anchor": "digital-products-and-downloads",
+   "blurb": "Make a file once, sell it forever: ebooks, templates, presets, spreadsheets, printables. These storefronts take the payment and deliver the file."
+  },
+  {
+   "id": "print-on-demand",
+   "title": "Print on demand",
+   "anchor": "print-on-demand",
+   "blurb": "Upload designs; when one sells, the platform prints, ships and handles support. No stock, no upfront production cost - your earnings are the margin over the base cost."
+  },
+  {
+   "id": "books",
+   "title": "Books, KDP and royalties",
+   "anchor": "books-kdp-and-royalties",
+   "blurb": "Publish once, earn a royalty on every sale or borrow. Print copies are made on demand, so there are no boxes in your garage."
+  },
+  {
+   "id": "affiliates",
+   "title": "Affiliate programs and networks",
+   "anchor": "affiliate-programs-and-networks",
+   "blurb": "Recommend products you actually use and earn a cut of each qualifying sale. All free to join; commission and payout terms below come from each program's own pages."
+  },
+  {
+   "id": "open-source",
+   "title": "Open-source and developer income",
+   "anchor": "open-source-and-developer-income",
+   "blurb": "Ways developers get paid for public work: sponsorships, donations, paid features and deploy-button referrals. Slow to grow, but it compounds with your project's reputation."
+  },
+  {
+   "id": "stock-media",
+   "title": "Stock media, templates and assets",
+   "anchor": "stock-media-templates-and-assets",
+   "blurb": "Upload photos, video, vectors and templates once; earn royalties each time they are licensed or used. Per-download payouts are small - this is a numbers game."
+  },
+  {
+   "id": "marketplaces",
+   "title": "App, plugin and theme marketplaces",
+   "anchor": "app-plugin-and-theme-marketplaces",
+   "blurb": "Sell software where buyers already shop: theme and plugin stores, app stores, template marketplaces. The marketplace brings traffic and takes a cut."
+  },
+  {
+   "id": "courses",
+   "title": "Courses and teaching",
+   "anchor": "courses-and-teaching",
+   "blurb": "Record once, sell repeatedly. Marketplaces bring students but control pricing; course platforms give you your own school for a monthly fee."
+  },
+  {
+   "id": "newsletters",
+   "title": "Newsletters and content",
+   "anchor": "newsletters-and-content",
+   "blurb": "Build an audience once; earn from subscriptions, ads and revenue shares on work that keeps being read and watched long after it is published."
+  },
+  {
+   "id": "investing",
+   "title": "Investing and yield (capital at risk)",
+   "anchor": "investing-and-yield-capital-at-risk",
+   "blurb": "Money earning money. These are real investments, not side hustles: returns are never guaranteed and values fall as well as rise - each platform below says so on its own pages. Nothing here is financial advice."
+  }
+ ],
+ "header": "<h1 align=\"center\">Awesome Passive Income</h1>\n\n<p align=\"center\"><img src=\"assets/banner.png\" alt=\"Awesome Passive Income - verified sources, honest costs\" width=\"100%\"></p>\n\n<p align=\"center\">\n<a href=\"https://awesome.re\"><img src=\"https://awesome.re/badge.svg\" alt=\"Awesome\"></a>\n<img src=\"https://img.shields.io/badge/PRs-welcome-brightgreen\" alt=\"PRs welcome\">\n<img src=\"https://img.shields.io/badge/license-CC0--1.0-blue\" alt=\"License CC0 1.0\">\n<a href=\"https://github.com/devanasolver/awesome-passive-income/commits/main\"><img src=\"https://img.shields.io/github/last-commit/devanasolver/awesome-passive-income\" alt=\"Last commit\"></a>\n</p>\n\n<p align=\"center\">\n<a href=\"https://github.com/devanasolver\"><img src=\"https://img.shields.io/badge/Follow-@devanasolver-181717?style=for-the-badge&logo=github\" alt=\"Follow on GitHub\"></a>\n<a href=\"https://github.com/devanasolver/awesome-passive-income/stargazers\"><img src=\"https://img.shields.io/github/stars/devanasolver/awesome-passive-income?style=for-the-badge&logo=github&label=Star%20this%20list\" alt=\"Star this list\"></a>\n</p>\n\n> Verified places to earn passive income: digital products, print on demand, KDP and royalties, affiliate programs, open-source funding, stock media, marketplaces, courses, newsletters and investing.\n\nMost \"passive income\" lists are recycled hype. This one sticks to what each platform's own pages say: the real sign-up link, the honest fee or revenue share, and the payout terms. Nothing here is overnight money - every source below pays slowly at first and compounds with a catalog, an audience or capital.\n\n**Rules of this list:** every entry was opened and checked on the verified date: the site is live, sign-ups are open, and the cost reflects what the site itself says. No get-rich-quick schemes, no unverifiable earnings claims, and the investing section carries its own risk notes. Details of how entries are checked are in [CONTRIBUTING.md](CONTRIBUTING.md).\n\nPart of a series of use-case directories. Last full check: 2026-10-18.\n",
+ "footer": "## How to use this list\n\n- **Pick one lane first.** A catalog of 20 digital products on one platform beats one product on five platforms. Each platform's audience takes months to find you.\n- **Match the lane to what you already have.** Designs: print on demand and stock. Knowledge: KDP, courses, a newsletter. Code: marketplaces, open-source funding and the deploy button. An audience: affiliates. Savings: investing.\n- **Read the cost column before signing up.** Free-to-start platforms take a bigger cut per sale; monthly-fee platforms are cheaper once you sell consistently.\n- **Affiliate income follows trust.** Recommending things you have not used burns the audience that pays you.\n- **Investing is not a side hustle.** Only the last section puts existing money to work, and every entry there can lose value. Never invest money you cannot leave untouched.\n\n## Contributing\n\nPlease read [CONTRIBUTING.md](CONTRIBUTING.md). Short version: open a pull request, one entry per PR, use the template. Real sign-up pages only, honest costs, no earnings hype.\n\n## About\n\nMaintained by [@devanasolver](https://github.com/devanasolver), who also makes [BookFolio](https://bookfolio-jvzoo.pages.dev), a WordPress theme for authors, and [AIRankWP](https://airankwp-jvzoo.pages.dev), an AI-SEO plugin - both sold through platforms in this list, with a 50% affiliate program (disclosed in the Affiliates section). Listings are decided by the criteria in CONTRIBUTING, not by who pays.\n\n## Sponsor me\n\nIf this list is useful, [buy me a coffee](https://buymeacoffee.com/isaac49).\n"
+}
